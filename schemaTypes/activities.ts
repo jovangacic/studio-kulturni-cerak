@@ -30,6 +30,7 @@ export const activityType = defineType({
           { title: 'Brendiranje', value: 'BRANDING' },
           { title: 'Mediji', value: 'MEDIA' },
           { title: 'Gostovanje', value: 'GUEST_APPEARANCE' },
+          { title: 'Nagrada', value: 'AWARD' },
           { title: 'Ostalo', value: 'OTHER' },
         ],
         layout: 'grid',
